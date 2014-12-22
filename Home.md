@@ -1,6 +1,6 @@
-The CME (SDK) provides a set of APIs for you to manage the content in MAAS server. What you can do with the API:
-* Create a record
-* Update a record
-* Delete a record
-* Fetch a record
-* Search records
+The CME (SDK) provides a set of APIs for you to manage the content in MAAS server. And this document tells you to do:
+* How to create content
+* How to update content
+* How to delete content
+* How to fetch content
+* How to search content
