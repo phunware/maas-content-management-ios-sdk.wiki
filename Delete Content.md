@@ -7,7 +7,7 @@ Deleting a record may trigger additional deletions if the record was referenced 
 This method deletes the record with a default priority, which may cause the task to execute after higher-priority tasks. If you want to delete records more urgently, please create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to delete multiple records simultaneously.
 
 ####Parameters
-`PWCMERecordID` – The ID of the record you want to delete. This method throws an exception if this parameter is `nil`.
+`recordID` – The ID of the record you want to delete. This method throws an exception if this parameter is `nil`.
 
 `completionHandler` – The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
