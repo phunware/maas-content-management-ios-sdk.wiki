@@ -1,6 +1,5 @@
-The CME (SDK) provides a set of APIs for you to manage the content which is saved in MAAS server. And this document tells you to do:
-* How to create content
-* How to update content
-* How to delete content
-* How to fetch content
-* How to search content
+The CME (SDK) provides a set of APIs for you to manage the content. And this document tells you:
+* [How to create / edit content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Create-&-Edit-content)
+* [How to fetch content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Fetch-Content)
+* [How to delete content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Delete-Content)
+* [How to query content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Query-Content)
