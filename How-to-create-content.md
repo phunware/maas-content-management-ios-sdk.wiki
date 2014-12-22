@@ -6,7 +6,7 @@ This API is used for creating a record. Once it's created successfully, you can 
 ####Callback
 `PWCMERecord` – A record is identical to the one you passed, and the record ID is added in `PWCMERecordID`.
 
-`NSError` – when there is any error happened, or else nil.
+`NSError` – When there is error happened, or else nil.
 
 ####Sample Code:
 ```objc
