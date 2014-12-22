@@ -10,7 +10,6 @@ This method searches the records with a default priority, which may cause the ta
 ####Param
 `query` - The query object containing the parameters for the search. This method throws an exception if this parameter is nil. 
  - Specify the search condition with NSPredicate in this query, for more information of NSPredicate, pleas see [Apple NSPredicate document](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/Predicates/AdditionalChapters/Introduction.html#//apple_ref/doc/uid/TP40001789).
-
  - Specify the return fields
  - Specify the sort information
 
