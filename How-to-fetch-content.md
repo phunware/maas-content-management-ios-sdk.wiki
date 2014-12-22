@@ -1,28 +1,27 @@
-This API is used for creating a record. Once it's created successfully, you can find it in our MAAS console, as well as getting it through the fetch API or query API.
+This API is used for fetch a specific record.
 
 ####Param
-`PWCMERecord` – A dictionary contains all the information you want to save, and the keys of dictionary must exactly match the corresponding ones you defined in content management of MAAS console.
+`PWCMERecordID` – In this record you have to specify the ID of record and structure ID which the content is in.
 
 ####Callback
-`PWCMERecord` – A record is identical to the one you passed, and the record ID is added in `PWCMERecordID`.
+`PWCMERecord` – A dictionary which contains all the information.
 
 `NSError` – When there is error happened, or else nil.
 
 ####Sample Code:
 ```objc
-    PWCMERecordID *recordID = [[PWCMERecordID alloc] initWithStructureID:xxx parentIdentifier:nil];
-    PWCMERecord *record = [[PWCMERecord alloc] initWithRecordID:recordID];
-    record[@"firstName"] = xxx;
-    record[@"lastName"] = xxx;
-    record[@"title"] = xxx;
-    record[@"office"] = xxx;
-    [[PWCMEContainer defaultContainer] saveRecord:record
-                                completionHandler:^(PWCMERecord *record, NSError *error) {
+    PWCMERecordID *recordID = …;
+    [[PWCMEContainer defaultContainer] fetchRecordWithID:recordID
+                                       completionHandler:^(PWCMERecord *record, NSError *error) {
         if (!error) {
-            // Record is created successfully, do something here
+		    // Record is fetch successfully, populate the fields and do something here
+            NSString *firstName = record[@"firstName"];
+            NSString *lastName = record[@"lastName"];
+            NSString *title = record[@"title"];
+            NSString *location = record[@"location"];
 		     …
         } else {
-            // Failed to create new record, do something here
+            // Failed to fetch a record, do something here
             NSLog(@"Error: %@", error.debugDescription);
         }
     }];
