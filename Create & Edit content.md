@@ -3,7 +3,7 @@
  completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler;
 ```
 
-This method creates a new record or update a record if you specify a ID of record which is existing in server side.
+This method creates a new record or update a existing record if you specify a ID of record.
  
 This method saves the record with a default priority, which may cause the task to execute after higher-priority tasks. To save records more urgently, create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to save multiple records simultaneously.
 
