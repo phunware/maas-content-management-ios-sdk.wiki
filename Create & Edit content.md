@@ -2,9 +2,10 @@
 - (void)saveRecord:(PWCMERecord *)record
  completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler;
 ```
-This method saves the record only if it has never been saved before or if it is newer than the version on the server. You cannot use this method to overwrite newer versions of a record on the server.
+
+This method creates a new record or update a record if you specify a ID of record which is existing in server side.
  
- This method saves the record with a default priority, which may cause the task to execute after higher-priority tasks. To save records more urgently, create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to save multiple records simultaneously.
+This method saves the record with a default priority, which may cause the task to execute after higher-priority tasks. To save records more urgently, create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to save multiple records simultaneously.
 
 ####Param
 `PWCMERecord` – The record to save. Update the existed one if you specified an ID of record and it's existing, or else create a new record. Throws an exception if this parameter is `nil`.
