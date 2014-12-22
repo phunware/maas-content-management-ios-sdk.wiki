@@ -3,7 +3,7 @@ This API is used for creating a record. Once it's created successfully, you can 
 ####Param
 `PWCMERecord` – A dictionary contains all the information you want to save, and the keys of dictionary must exactly match the corresponding ones you defined in content management of MAAS console.
 
-####Return
+####Callback
 `PWCMERecord` – A record is identical to the one you passed, and the record ID is added.
 `NSError` – when there is any error happened, or else nil.
 
