@@ -7,7 +7,7 @@ This method fetches the record with a default priority, which may cause the task
 ####Parameters
 `recordID` – The ID of the record you want to fetch. It throws an exception if this parameter is `nil`.
 
-`completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
+`completionHandler` – The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
  - `record`: The requested record object. If no such record is found, this parameter is `nil`.
  
