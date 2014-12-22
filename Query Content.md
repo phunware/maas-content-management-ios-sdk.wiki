@@ -7,7 +7,7 @@ This method is using for search against the current container. But please do not
 
 This method searches the records with a default priority, which may cause the task to execute after higher-priority tasks. If you want to search records more urgently, please create a `PWCMEModifyRecordsOperation` object with the desired priority. 
 
-####Param
+####Parameters
 `query` - The query object containing the parameters for the search. This method throws an exception if this parameter is nil. 
  - Specify the search condition with NSPredicate in this query, for more information of NSPredicate, pleas see [Apple NSPredicate document](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/Predicates/AdditionalChapters/Introduction.html#//apple_ref/doc/uid/TP40001789).
  - Specify the return fields
