@@ -1,7 +1,7 @@
 This API is used for updating a record. 
 
 ####Param
-`PWCMERecord` – A dictionary contains all the information you want to update, you have to specify the ID of record in `PWCMERecordID` of `PWCMERecord`, or else a new record will be crated.
+`PWCMERecord` – A dictionary contains all the information you want to update, you have to specify the ID of record in `PWCMERecordID` of `PWCMERecord`, or else a new record will be created.
 
 ####Callback
 `PWCMERecord` – A record is identical to the one you passed.
