@@ -3,6 +3,7 @@ Param: PWCMERecord – a dictionary contains all the information you want to cre
 Return: PWCMERecord – a record is identical to the one you passed, and the record ID is added.
 	NSError – when there is any error happened, or else nil.
 Example:
+```objc
     PWCMERecordID *recordID = [[PWCMERecordID alloc] initWithStructureID:xxx parentIdentifier:nil];
     PWCMERecord *record = [[PWCMERecord alloc] initWithRecordID:recordID];
     record[@"firstName"] = xxx;
@@ -19,3 +20,4 @@ Example:
             NSLog(@"Error: %@", error.debugDescription);
         }
     }];
+```
