@@ -7,7 +7,7 @@ This method saves the record only if it has never been saved before or if it is 
  This method saves the record with a default priority, which may cause the task to execute after higher-priority tasks. To save records more urgently, create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to save multiple records simultaneously.
 
 ####Param
-`PWCMERecord` – The record to save, to update the existed record if you specified an ID of record, or else create a new one. This method throws an exception if this parameter is `nil`.
+`PWCMERecord` – The record to save. Update the existed one if you specified an ID of record and it's existing, or else create a new record. Throws an exception if this parameter is `nil`.
 
 ####Callback
 `completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
