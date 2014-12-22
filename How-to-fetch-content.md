@@ -1,5 +1,8 @@
 This API is used for fetch a specific record.
-
+```objc
+- (void)fetchRecordWithID:(PWCMERecordID *)recordID
+        completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler
+```
 ####Param
 `PWCMERecordID` – In this record you have to specify the ID of record and ID of structure which the content is in.
 
