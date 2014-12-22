@@ -11,7 +11,7 @@ This method deletes the record with a default priority, which may cause the task
 
 `completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
- - `record`: The record ID you attempted to delete. If no such record is found, this parameter is `nil`.
+ - `recordID`: The record ID you attempted to delete. If no such record is found, this parameter is `nil`.
  
  - `error`: An error object or `nil` if the record was fetched successfully. Use the information in the error object to determine whether a problem has a workaround.
 
