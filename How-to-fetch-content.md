@@ -4,17 +4,14 @@ This API is used for fetching one record asynchronously from the current contain
         completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler
 ```
 ####Param
-`PWCMERecordID` – In this record you have to specify the ID of record and ID of structure which the content is in.
+`PWCMERecordID` – The ID of the record you want to fetch. This method throws an exception if this parameter is `nil`.
 
 ####Callback
 `completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
  - `record`: The requested record object. If no such record is found, this parameter is `nil`.
  
- - `error`: An error object, or `nil` if the record was fetched successfully. Use the information in the error object to determine whether a problem has a workaround
-`PWCMERecord` – A dictionary which contains all the information.
-
-`NSError` – When there is error happened, or else nil.
+ - `error`: An error object, or `nil` if the record was fetched successfully. Use the information in the error object to determine whether a problem has a workaround.
 
 ####Sample Code:
 ```objc
