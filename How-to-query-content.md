@@ -1,4 +1,4 @@
-This API is used for query any products as you want.
+This API is used for query any products, you can specify the query condition within `NSPredicate`, and sort the result as you want.
 
 ####Param
 `PWCMEQuery` – In which you can specify NSPredicate query condition by `predicate` property, specify NSSortDescriptor sort information by `sortDescriptors` property and specify the desire return fields by `desiredKeys`.
