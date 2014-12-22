@@ -5,7 +5,7 @@
 This method fetches the record with a default priority, which may cause the task to execute after higher-priority tasks. If you want to fetch records more urgently, please create a `PWCMEFetchRecordsOperation` object with the desired priority. You can also use that operation object to fetch multiple records simultaneously.
 
 ####Parameters
-`PWCMERecordID` – The ID of the record you want to fetch. It throws an exception if this parameter is `nil`.
+`recordID` – The ID of the record you want to fetch. It throws an exception if this parameter is `nil`.
 
 `completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
