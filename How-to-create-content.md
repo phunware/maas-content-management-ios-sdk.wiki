@@ -1,7 +1,7 @@
 This API is used for creating a record. Once it's created successfully, you can find it in our MAAS portal, as well as getting it through the fetch API or query API.
 
 ####Param
-**PWCMERecord** – a dictionary contains all the information you want to create, and the keys in this dictionary must exactly match the ones under the structure in content management of MAAS console.
+_PWCMERecord_ – a dictionary contains all the information you want to create, and the keys in this dictionary must exactly match the ones under the structure in content management of MAAS console.
 
 ####Return
 **PWCMERecord** – a record is identical to the one you passed, and the record ID is added.
