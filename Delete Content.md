@@ -9,7 +9,7 @@ This method deletes the record with a default priority, which may cause the task
 ####Parameters
 `PWCMERecordID` – The ID of the record you want to delete. This method throws an exception if this parameter is `nil`.
 
-`completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
+`completionHandler` – The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
  - `recordID`: The record ID you attempted to delete. If no such record is found, this parameter is `nil`.
  
