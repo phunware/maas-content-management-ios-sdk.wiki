@@ -1,12 +1,18 @@
-This API is used for creating a record. Once it's created successfully, you can find it in our MAAS console, as well as getting it through the fetch API or query API.
+```objc
+- (void)saveRecord:(PWCMERecord *)record
+ completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler;
+```
+This method saves the record only if it has never been saved before or if it is newer than the version on the server. You cannot use this method to overwrite newer versions of a record on the server.
+ 
+ This method saves the record with a default priority, which may cause the task to execute after higher-priority tasks. To save records more urgently, create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to save multiple records simultaneously.
 
 ####Param
-`PWCMERecord` – A dictionary contains all the information you want to save, and the keys of dictionary must exactly match the corresponding ones you defined in content management of MAAS console.
+`PWCMERecord` – The record to save, to update the existed record if you specified an ID of record, or else create a new one. This method throws an exception if this parameter is `nil`.
 
 ####Callback
-`PWCMERecord` – A record is identical to the one you passed, and the record ID is added in `PWCMERecordID`.
-
-`NSError` – When there is error happened, or else nil.
+`completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
+ - `record`: The record object you attempted to save.
+ - `error`: An error object, or `nil` if the record was saved successfully. Use the information in the error object to determine whether a problem has a workaround.
 
 ####Sample Code:
 ```objc
