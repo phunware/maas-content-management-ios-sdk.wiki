@@ -1,7 +1,7 @@
 This API is used for fetch a specific record.
 
 ####Param
-`PWCMERecordID` – In this record you have to specify the ID of record and structure ID which the content is in.
+`PWCMERecordID` – In this record you have to specify the ID of record and ID of structure which the content is in.
 
 ####Callback
 `PWCMERecord` – A dictionary which contains all the information.
