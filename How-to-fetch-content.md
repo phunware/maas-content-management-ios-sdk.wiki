@@ -1,4 +1,4 @@
-This API is used for fetching one record asynchronously from the current container. 
+This API is used for fetching one record asynchronously from the current container. Use this method to fetch records that are not urgent to your app’s execution. This method fetches the record with a default priority, which may cause the task to execute after higher-priority tasks. To fetch records more urgently, create a `PWCMEFetchRecordsOperation` object with the desired priority. You can also use that operation object to fetch multiple records simultaneously.
 ```objc
 - (void)fetchRecordWithID:(PWCMERecordID *)recordID
         completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler
