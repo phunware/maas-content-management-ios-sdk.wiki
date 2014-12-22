@@ -1,4 +1,3 @@
-This API is used for fetching one record asynchronously from the current container. 
 ```objc
 - (void)fetchRecordWithID:(PWCMERecordID *)recordID
         completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler
