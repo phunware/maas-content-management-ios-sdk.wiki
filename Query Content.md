@@ -8,10 +8,9 @@ Use this method to execute searches against the current container.
 Do not use this method when the number of returned records is potentially more than a hundred records. For efficiency, all queries automatically limit the number of returned records based on current conditions. If your query hits the maximum value, this method returns only the first portion of the overall results. The number of returned records should be sufficient in most cases, but to get the entire set of records you must use a `PWCMEQueryOperation` object instead. Query operations also return a maximum number of results, but when they do, they provide a cursor object that you can use to fetch the next batch of results.
 
 ####Param
-`query` The query object containing the parameters for the search. This method throws an exception if this parameter is nil. For information about how to construct queries, see `PWCMEQuery` Class Reference.
+`query` - The query object containing the parameters for the search. This method throws an exception if this parameter is nil. For information about how to construct queries, see `PWCMEQuery` Class Reference.
 
-####Callback
-`completionHandler` The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
+`completionHandler` - The block to execute with the results. Your block must be capable of running on any thread of the app and take the following parameters:
  
  - `results`: An array containing zero or more PWCMERecord objects. The returned records correspond to the records in the current container that match the parameters of the query.
  
