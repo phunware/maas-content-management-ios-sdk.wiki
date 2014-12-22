@@ -1,7 +1,7 @@
-This API is used for delete a specific record from MAAS server.
+This API is used for query any products as you want.
 
 ####Param
-`PWCMEQuery` – in which you can specify NSPredicate query condition by `predicate` property, specify NSSortDescriptor sort information by `sortDescriptors` property and specify the desire return fields by `desiredKeys`.
+`PWCMEQuery` – In which you can specify NSPredicate query condition by `predicate` property, specify NSSortDescriptor sort information by `sortDescriptors` property and specify the desire return fields by `desiredKeys`.
 
 ####Callback
 `PWCMERecord` – A list of PWCMERecord or nil if no corresponding record found.
