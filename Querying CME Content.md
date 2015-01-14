@@ -44,6 +44,10 @@ Do not use this method when the number of returned records is potentially more t
 #### Execute Query Using `PWCMEQueryOperation`
 ```objc
 PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithQuery:query];
+[operation setQueryCompletionBlock:^(NSArray *records, PWCMEQueryCursor *cursor, NSError *error) {
+    // Handle response
+}];
+
 [PWCMEContainer defaultContainer] addOperation:operation];
 ```
 
@@ -51,5 +55,9 @@ PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithQuery:quer
 The results of your query may be larger than your current `resultsLimit`. If this is the case a `PWCMEQueryCursor` object will be returned. You can use the cursor to initialize another `PWCMEQueryOperation` to fetch additional records:
 ```objc
 PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithCursor:cursor];
+[operation setQueryCompletionBlock:^(NSArray *records, PWCMEQueryCursor *cursor, NSError *error) {
+    // Handle response
+}];
+
 [PWCMEContainer defaultContainer] addOperation:operation];
 ```
