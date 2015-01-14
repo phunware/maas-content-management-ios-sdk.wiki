@@ -17,14 +17,15 @@ This method deletes the record with a default priority, which may cause the task
 
 ####Sample Code
 ```objc
-    PWCMERecordID *recordID = …;
-    [[PWCMEContainer defaultContainer] deleteRecordWithID:recordID
-                                        completionHandler:^(PWCMERecordID *recordID, NSError *error) {
-        if (!error) {
-            // The record was successfully deleted
-        } else {
-            // Something went wrong. Be sure to handle the error!
-            NSLog(@"Error: %@", error.debugDescription);
-        }
-    }];
+PWCMERecordID *recordID = …;
+[[PWCMEContainer defaultContainer] deleteRecordWithID:recordID
+                                    completionHandler:^(PWCMERecordID *recordID, NSError *error) {
+    if (!error) {
+        // The record was successfully deleted
+    }
+    else {
+        // Something went wrong. Be sure to handle the error!
+        NSLog(@"Error: %@", error.debugDescription);
+    }
+}];
 ```
