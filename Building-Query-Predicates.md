@@ -13,3 +13,46 @@ The predicates you create for your query objects must follow these rules:
   * Use %@ for value objects such as strings, numbers, and dates.
   * Use %K for the name of a field. This substitution variable indicates that the substituted string should be used to look up a field name.
 * `BETWEEN` queries are not currently supported.
+
+## Supported Predicate Operators
+<table width="100%" >
+  <tr>
+  <th style="text-align:center;">Operation</th>
+  <th style="text-align:center;">Supported Operators</th>
+  </tr>
+  <tr>
+    <td>Basic comparisons</td>
+    <td>
+     =, ==, >=, =>, <=, =<, <, >!=, <>
+    </td>
+  </tr>
+<tr>
+    <td>Basic compound predicates</td>
+    <td>
+     AND, &&<br>NOT
+    </td>
+  </tr>
+<tr>
+    <td>String comparisons</td>
+    <td>
+     BEGINSWITH
+    </td>
+  </tr>
+<tr>
+    <td>Aggregate Operations</td>
+    <td>
+     IN<br>
+     CONTAINS
+    </td>
+  </tr>
+<tr>
+    <td>Regular expressions</td>
+    <td>
+     MATCHES
+    </td>
+  </tr>
+</table>
+
+Specifying an unsupported operator or data type in your query’s predicate results in silent error when you execute the query.
+
+## Sample Predicate Format Strings
