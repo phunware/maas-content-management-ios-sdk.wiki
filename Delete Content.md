@@ -21,10 +21,9 @@ This method deletes the record with a default priority, which may cause the task
     [[PWCMEContainer defaultContainer] deleteRecordWithID:recordID
                                         completionHandler:^(PWCMERecordID *recordID, NSError *error) {
         if (!error) {
-            // The record is deleted successfully, do something here
-		     …
+            // The record was successfully deleted
         } else {
-            // Failed to delete a record, do something here
+            // Something went wrong. Be sure to handle the error!
             NSLog(@"Error: %@", error.debugDescription);
         }
     }];
