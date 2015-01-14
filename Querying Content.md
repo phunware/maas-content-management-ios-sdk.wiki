@@ -31,12 +31,13 @@ There are 2 ways of executing a query:
 ```objc
 [[PWCMEContainer defaultContainer] performQuery:query 
 			      completionHandler:^(NSArray *records, NSError *error) {
-        if (!error) {
-            // Process the records
-        } else {
-            // Failed to delete a record, handle the error
-            NSLog(@"Error: %@", error.debugDescription);
-        }
+    if (!error) {
+        // Process the records
+    }
+    else {
+        // Failed to delete a record, handle the error
+        NSLog(@"Error: %@", error.debugDescription);
+    }
 }];
 ```
 
