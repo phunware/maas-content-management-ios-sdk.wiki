@@ -19,14 +19,9 @@ This method fetches the record with a default priority, which may cause the task
     [[PWCMEContainer defaultContainer] fetchRecordWithID:recordID
                                        completionHandler:^(PWCMERecord *record, NSError *error) {
         if (!error) {
-		    // Record is fetch successfully, populate the fields and do something here
-            NSString *firstName = record[@"firstName"];
-            NSString *lastName = record[@"lastName"];
-            NSString *title = record[@"title"];
-            NSString *location = record[@"location"];
-		     …
+            // Use the record
         } else {
-            // Failed to fetch a record, do something here
+            // Something went wrong. Be sure to handle the error!
             NSLog(@"Error: %@", error.debugDescription);
         }
     }];
