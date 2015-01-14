@@ -25,7 +25,7 @@ record[@"office"] = @"San Diego";
 [[PWCMEContainer defaultContainer] saveRecord:record
                             completionHandler:^(PWCMERecord *record, NSError *error) {
     if (!error) {
-        // The record was successfully created
+        // The record was successfully created.
     }
     else {
         // Something went wrong. Be sure to handle the error!
