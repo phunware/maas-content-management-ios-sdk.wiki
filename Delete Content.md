@@ -4,7 +4,7 @@
 ```
 Deleting a record may trigger additional deletions if the record was referenced by other records. This method reports only the ID of the record you asked to delete. PWCME does not report deletions triggered by owning relationships between records.
 
-This method deletes the record with a default priority, which may cause the task to execute after higher-priority tasks. If you want to delete records more urgently, please create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to delete multiple records simultaneously.
+This method deletes the record with a default priority, which may cause the task to execute after higher-priority tasks. If you want to delete records more urgently, create a `PWCMEModifyRecordsOperation` object with the desired priority. You can also use that operation object to delete multiple records simultaneously.
 
 ####Parameters
 `recordID` – The ID of the record you want to delete. An exception is thrown if this parameter is `nil`.
