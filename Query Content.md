@@ -3,7 +3,7 @@
    completionHandler:(void (^)(NSArray *results, NSError *error))completionHandler;
 ```
 
-This method is used to search against the current container. 
+The PWCME SDK provides convenient methods that allow you to very easily search and filter for CME content. The primary classes are `PWCMEQuery` and `PWCMEQueryOperation`.
 
 Do not use this method when the number of returned records is potentially more than a hundred records; for efficiency, all queries automatically limit the number of returned records based on current conditions. If your query hits the maximum value, this method returns only the first portion of the overall results. The number of returned records should be sufficient in most cases, but to get the entire set of records you must use a `PWCMEQueryOperation` object instead. Query operations also return a maximum number of results, but when they do, they provide a cursor object that you can use to fetch the next batch of results.
 
