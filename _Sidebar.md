@@ -2,4 +2,4 @@
 * [Creating and Editing Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Create-and-Edit-content)
 * [Fetching Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Fetch-Content)
 * [Deleting Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Delete-Content)
-* [Querying Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Query-Content)
+* [Querying Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Querying-Content)
