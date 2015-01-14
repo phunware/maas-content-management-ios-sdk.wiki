@@ -2,4 +2,4 @@ Welcome to Phunware's CME SDK how-to section (iOS). Below is a list of wiki arti
 * [Create and Edit Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Create-and-Edit-content)
 * [Fetch Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Fetch-Content)
 * [Delete Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Delete-Content)
-* [Query Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Query-Content)
+* [Query Content](https://github.com/phunware/maas-content-management-ios-sdk/wiki/Querying-Content)
