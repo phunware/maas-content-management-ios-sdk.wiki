@@ -24,7 +24,7 @@ This method searches the records with a default priority, which may cause the ta
 ####Sample Code
 ```objc
     // Construct the query condition of the predicate.
-    NSComparisonPredicate *predicate1 = (id)[NSPredicate predicateWithFormat:@" title like 'engineer' "];
+    NSComparisonPredicate *predicate1 = (id)[NSPredicate predicateWithFormat:@"title LIKE 'engineer'"];
     NSComparisonPredicate *predicate2 = (id)[NSPredicate predicateWithFormat:@"location IN { 'Austin' }"];
     NSCompoundPredicate *compound = [[NSCompoundPredicate alloc] initWithType:NSOrPredicateType 
 									    subpredicates:@[predicate1, predicate2]];
@@ -34,13 +34,11 @@ This method searches the records with a default priority, which may cause the ta
     query.desiredKeys = @[@"firstName", @"lastName"];
     
     [[PWCMEContainer defaultContainer] performQuery:query 
-					     completionHandler:^(NSArray *records, NSError *error) {
+					     completionHandler:^(NSArray *records, PWCMEQueryCursor *cursor, NSError *error) {
         if (!error) {
-            for (PWCMERecord *record in records) {
-                // here you can get the record information
-            }
+            // Process the records
         } else {
-            // Failed to delete a record, do something here
+            // Failed to delete a record, handle the error
             NSLog(@"Error: %@", error.debugDescription);
         }
     }];
