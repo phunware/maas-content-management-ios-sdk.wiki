@@ -14,7 +14,7 @@ The predicates you create for your query objects must follow these rules:
   * Use %K for the name of a field. This substitution variable indicates that the substituted string should be used to look up a field name.
 * `BETWEEN` queries are not currently supported.
 
-## Supported Predicate Operators
+### Supported Predicate Operators
 <table width="100%" >
   <tr>
   <th style="text-align:center;">Operation</th>
@@ -56,3 +56,15 @@ The predicates you create for your query objects must follow these rules:
 Specifying an unsupported operator or data type in your query’s predicate results in silent error when you execute the query.
 
 ## Sample Predicate Format Strings
+
+To match the contents of a field to a specific value, use a predicate similar to the ones shown in Listing 2. All of the listed predicates generate the same set of results, which in the example means that the favoriteColors field contains the value red. The value in the field must match the value you specify in the predicate exactly. String-based comparisons are case insensitive but otherwise all comparisons must be an exact match of the specified value.
+
+#### Matching a field to a specific value
+```obj-c
+NSPredicate predicate = nil;
+predicate = [NSPredicate predicateWithFormat:@"ANY favoriteColors = 'red'"];
+predicate = [NSPredicate predicateWithFormat:@"favoriteColors CONTAINS 'red'"];
+predicate = [NSPredicate predicateWithFormat:@"'red' IN favoriteColors"];
+predicate = [NSPredicate predicateWithFormat:@"%K CONTAINS %@", @"favoriteColors", @"red"];
+```
+
