@@ -21,7 +21,7 @@ PWCMERecordID *recordID = …;
 [[PWCMEContainer defaultContainer] deleteRecordWithID:recordID
                                     completionHandler:^(PWCMERecordID *recordID, NSError *error) {
     if (!error) {
-        // The record was successfully deleted
+        // The record was successfully deleted.
     }
     else {
         // Something went wrong. Be sure to handle the error!
