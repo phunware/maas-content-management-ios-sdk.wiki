@@ -18,10 +18,10 @@ This method saves the record with a default priority, which may cause the task t
 ```objc
     PWCMERecordID *recordID = [[PWCMERecordID alloc] initWithStructureID:xxx parentIdentifier:nil];
     PWCMERecord *record = [[PWCMERecord alloc] initWithRecordID:recordID];
-    record[@"firstName"] = xxx;
-    record[@"lastName"] = xxx;
-    record[@"title"] = xxx;
-    record[@"office"] = xxx;
+    record[@"firstName"] = @"John";
+    record[@"lastName"] = @"Smith";
+    record[@"title"] = @"President";
+    record[@"office"] = @"San Diego";
     [[PWCMEContainer defaultContainer] saveRecord:record
                                 completionHandler:^(PWCMERecord *record, NSError *error) {
         if (!error) {
