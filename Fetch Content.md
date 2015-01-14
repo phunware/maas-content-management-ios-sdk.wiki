@@ -15,14 +15,15 @@ This method fetches the record with a default priority, which may cause the task
 
 ####Sample Code
 ```objc
-    PWCMERecordID *recordID = …;
-    [[PWCMEContainer defaultContainer] fetchRecordWithID:recordID
-                                       completionHandler:^(PWCMERecord *record, NSError *error) {
-        if (!error) {
-            // Use the record
-        } else {
-            // Something went wrong. Be sure to handle the error!
-            NSLog(@"Error: %@", error.debugDescription);
-        }
-    }];
+PWCMERecordID *recordID = …;
+[[PWCMEContainer defaultContainer] fetchRecordWithID:recordID
+                                   completionHandler:^(PWCMERecord *record, NSError *error) {
+    if (!error) {
+        // Use the record
+    }
+    else {
+        // Something went wrong. Be sure to handle the error!
+        NSLog(@"Error: %@", error.debugDescription);
+    }
+}];
 ```
