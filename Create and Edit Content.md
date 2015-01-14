@@ -27,7 +27,8 @@ This method saves the record with a default priority, which may cause the task t
         if (!error) {
             NSLog(@"It's created successfully");
         } else {
-            NSLog(@"Failed to create with Error: %@", error.debugDescription);
+            // Something went wrong. Be sure to handle the error!
+            NSLog(@"Error: %@", error.debugDescription);
         }
     }];
 ```
