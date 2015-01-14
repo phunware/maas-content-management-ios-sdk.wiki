@@ -51,7 +51,7 @@ PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithQuery:quer
 [PWCMEContainer defaultContainer] addOperation:operation];
 ```
 
-## Paginating Query Responses
+## Paging Query Responses
 The results of your query may be larger than your current `resultsLimit`. If this is the case a `PWCMEQueryCursor` object will be returned. You can use the cursor to initialize another `PWCMEQueryOperation` to fetch additional records:
 ```objc
 PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithCursor:cursor];
