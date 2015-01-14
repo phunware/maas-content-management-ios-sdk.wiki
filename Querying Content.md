@@ -11,7 +11,6 @@ NSComparisonPredicate *predicate2 = (id)[NSPredicate predicateWithFormat:@"locat
 NSCompoundPredicate *compound = [[NSCompoundPredicate alloc] initWithType:NSOrPredicateType 
 									    subpredicates:@[predicate1, predicate2]];
 ```
-
 2. Initialize your `PWCMEQuery` object with the predicate.
 ```objc
 PWCMEQuery *query = [[PWCMEQuery alloc] initWithFieldName:@"people" predicate:compound];
