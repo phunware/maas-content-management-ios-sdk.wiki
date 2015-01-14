@@ -6,8 +6,8 @@ Constructing a query takes just a few steps.
 
 #### Create an `NSPredicate`:
 ```objc
-NSComparisonPredicate *predicate1 = (id)[NSPredicate predicateWithFormat:@"title LIKE 'engineer'"];
-NSComparisonPredicate *predicate2 = (id)[NSPredicate predicateWithFormat:@"location IN { 'Austin' }"];
+NSComparisonPredicate *predicate1 = [NSComparisonPredicate predicateWithFormat:@"title LIKE 'engineer'"];
+NSComparisonPredicate *predicate2 = [NSComparisonPredicate predicateWithFormat:@"location IN { 'Austin' }"];
 NSCompoundPredicate *compound = [[NSCompoundPredicate alloc] initWithType:NSOrPredicateType 
 									    subpredicates:@[predicate1, predicate2]];
 ```
