@@ -19,7 +19,7 @@ PWCMERecordID *recordID = …;
 [[PWCMEContainer defaultContainer] fetchRecordWithID:recordID
                                    completionHandler:^(PWCMERecord *record, NSError *error) {
     if (!error) {
-        // Use the record
+        // Use the record.
     }
     else {
         // Something went wrong. Be sure to handle the error!
