@@ -2,7 +2,7 @@
 - (void)fetchRecordWithID:(PWCMERecordID *)recordID
         completionHandler:(void (^)(PWCMERecord *record, NSError *error))completionHandler
 ```
-This method fetches the record with a default priority, which may cause the task to execute after higher-priority tasks. If you want to fetch records more urgently, please create a `PWCMEFetchRecordsOperation` object with the desired priority. You can also use that operation object to fetch multiple records simultaneously.
+This method fetches the record with a default priority, which may cause the task to execute after higher-priority tasks. If you want to fetch records more urgently, create a `PWCMEFetchRecordsOperation` object with the desired priority. You can also use that operation object to fetch multiple records simultaneously.
 
 ####Parameters
 `recordID` – The ID of the record you want to fetch. An exception is thrown if this parameter is `nil`.
