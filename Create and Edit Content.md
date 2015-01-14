@@ -25,7 +25,7 @@ This method saves the record with a default priority, which may cause the task t
     [[PWCMEContainer defaultContainer] saveRecord:record
                                 completionHandler:^(PWCMERecord *record, NSError *error) {
         if (!error) {
-            // Record was created succesffuly, the returnedrecord will now have a valid PWCMERecordID associated with it
+            // Record was created successfully, the returnedrecord will now have a valid PWCMERecordID associated with it
         } else {
             // Something went wrong, be sure to properly handle the error
             NSLog(@"Error: %@", error.debugDescription);
