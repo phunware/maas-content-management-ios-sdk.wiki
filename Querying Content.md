@@ -10,7 +10,7 @@ Constructing a query takes just a few steps.
 NSComparisonPredicate *predicate1 = [NSComparisonPredicate predicateWithFormat:@"title LIKE 'engineer'"];
 NSComparisonPredicate *predicate2 = [NSComparisonPredicate predicateWithFormat:@"location IN { 'Austin' }"];
 NSCompoundPredicate *compound = [[NSCompoundPredicate alloc] initWithType:NSOrPredicateType 
-									    subpredicates:@[predicate1, predicate2]];
+							    subpredicates:@[predicate1, predicate2]];
 ```
 
 #### Initialize your `PWCMEQuery` object with the predicate:
@@ -30,7 +30,7 @@ There are 2 ways of executing a query:
 #### Execute Query Against A `PWCMEContainer`
 ```objc
 [[PWCMEContainer defaultContainer] performQuery:query 
-					     completionHandler:^(NSArray *records, NSError *error) {
+			      completionHandler:^(NSArray *records, NSError *error) {
         if (!error) {
             // Process the records
         } else {
@@ -49,7 +49,7 @@ PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithQuery:quer
     // Handle response
 }];
 
-[PWCMEContainer defaultContainer] addOperation:operation];
+[[PWCMEContainer defaultContainer] addOperation:operation];
 ```
 
 ## Paging Query Responses
@@ -60,5 +60,5 @@ PWCMEQueryOperation *operation = [[PWCMEQueryOperation alloc] initWithCursor:cur
     // Handle response
 }];
 
-[PWCMEContainer defaultContainer] addOperation:operation];
+[[PWCMEContainer defaultContainer] addOperation:operation];
 ```
