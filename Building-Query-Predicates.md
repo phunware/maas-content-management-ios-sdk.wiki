@@ -12,3 +12,4 @@ The predicates you create for your query objects must follow these rules:
 * Predicates support the following variable substitution strings:
   * Use %@ for value objects such as strings, numbers, and dates.
   * Use %K for the name of a field. This substitution variable indicates that the substituted string should be used to look up a field name.
+* `BETWEEN` queries are not currently supported.
