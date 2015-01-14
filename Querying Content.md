@@ -5,6 +5,7 @@ The `PWCME` SDK provides convenient methods that allow you to very easily search
 Constructing a query takes just a few steps.
 
 #### Create an `NSPredicate`:
+`PWCMEQuery` supports a wide variety of NSPredicate options. Please see `Constructing Query Predicates` for more information.
 ```objc
 NSComparisonPredicate *predicate1 = [NSComparisonPredicate predicateWithFormat:@"title LIKE 'engineer'"];
 NSComparisonPredicate *predicate2 = [NSComparisonPredicate predicateWithFormat:@"location IN { 'Austin' }"];
